@@ -1,0 +1,245 @@
+.discover-page {
+  --discover-surface: #ffffff;
+  --discover-surface-soft: #f4f5f8;
+  --discover-border: #d1d5db;
+  --discover-ink: #212121;
+  --discover-muted: #4b5563;
+  --discover-primary: #514796;
+  --discover-primary-dark: #403879;
+  background: var(--discover-surface);
+}
+
+.discover-page .discover-main {
+  width: min(calc(100% - 2rem), 67rem);
+  color: var(--discover-ink);
+}
+
+.discover-hero {
+  display: grid;
+  gap: 1.25rem;
+  padding-block: 4rem 2.5rem;
+  border-bottom: 1px solid var(--discover-border);
+}
+
+.discover-hero h1 {
+  max-width: 48rem;
+  font-size: clamp(2.2rem, 10vw, 3.5rem);
+}
+
+.discover-hero > p {
+  max-width: 42rem;
+  margin: 0;
+  color: var(--discover-muted);
+  font-size: 1.05rem;
+}
+
+.visit-panel {
+  margin-block: 2rem 4rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--discover-surface-soft), #ffffff);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 5%);
+}
+
+.visit-panel h2 {
+  margin-bottom: 0.6rem;
+  color: var(--discover-primary-dark);
+}
+
+.visit-panel > p:last-child {
+  margin: 0;
+  color: var(--discover-muted);
+}
+
+.places-section {
+  padding-bottom: 5rem;
+}
+
+.places-heading {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.places-heading > p {
+  max-width: 36rem;
+  margin: 0;
+  color: var(--discover-muted);
+}
+
+.places-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+.place-card {
+  display: grid;
+  grid-template-areas:
+    "titulo"
+    "imagem"
+    "endereco"
+    "descricao"
+    "acao";
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 1rem;
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--discover-border);
+  border-radius: 0.5rem;
+  background: linear-gradient(135deg, #ffffff, var(--discover-surface-soft));
+  box-shadow: 0 1px 2px rgb(0 0 0 / 5%);
+}
+
+.place-card h2 {
+  grid-area: titulo;
+  color: var(--discover-ink);
+  font-size: 1.35rem;
+}
+
+.place-card figure {
+  grid-area: imagem;
+  align-self: stretch;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 0.35rem;
+  background: #e5e7eb;
+}
+
+.place-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 12.5rem;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.place-card address {
+  grid-area: endereco;
+  color: var(--discover-primary-dark);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.place-card > p {
+  grid-area: descricao;
+  margin: 0;
+  color: var(--discover-muted);
+}
+
+.place-card button {
+  grid-area: acao;
+  min-height: 2.75rem;
+  align-self: end;
+  justify-self: start;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 0.3rem;
+  background: var(--discover-primary);
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+}
+
+.place-card button:hover,
+.place-card button:focus-visible {
+  background: var(--discover-primary-dark);
+}
+
+.places-noscript {
+  padding: 1rem;
+  border: 1px solid var(--discover-border);
+  border-radius: 0.5rem;
+  color: var(--discover-muted);
+}
+
+@media screen and (min-width: 40.0625rem) {
+  .discover-hero,
+  .places-heading {
+    grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+    align-items: end;
+    gap: 2rem;
+  }
+
+  .discover-hero {
+    padding-block: 5rem 3rem;
+  }
+
+  .visit-panel {
+    padding: 1.75rem 2rem;
+  }
+
+  .place-card {
+    grid-template-areas:
+      "imagem titulo"
+      "imagem endereco"
+      "imagem descricao"
+      "imagem acao";
+    grid-template-columns: minmax(15rem, 0.85fr) minmax(0, 1.15fr);
+    grid-template-rows: auto auto 1fr auto;
+    gap: 0.8rem 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .place-card:nth-child(even) {
+    grid-template-areas:
+      "titulo imagem"
+      "endereco imagem"
+      "descricao imagem"
+      "acao imagem";
+    grid-template-columns: minmax(0, 1.15fr) minmax(15rem, 0.85fr);
+  }
+
+  .place-card img {
+    min-height: 100%;
+  }
+}
+
+@media screen and (min-width: 64.0625rem) {
+  .places-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .place-card,
+  .place-card:nth-child(even) {
+    grid-template-areas:
+      "titulo"
+      "imagem"
+      "endereco"
+      "descricao"
+      "acao";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr auto;
+  }
+
+  .place-card img {
+    min-height: 12.5rem;
+  }
+}
+
+@media (hover: hover) and (min-width: 40.0625rem) {
+  .place-card img {
+    transition:
+      filter 220ms ease,
+      transform 220ms ease;
+  }
+
+  .place-card figure:hover img {
+    filter: saturate(1.15) contrast(1.04);
+    transform: scale(1.045);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .discover-page *,
+  .discover-page *::before,
+  .discover-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
