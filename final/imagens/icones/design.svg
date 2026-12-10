@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Ícone de design</title>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <path d="m18 46 4-13 20-20 9 9-20 20-13 4Z" fill="none" stroke="#3fb950" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m22 33 9 9m10-28 9 9" fill="none" stroke="#3fb950" stroke-width="4"/>
+</svg>

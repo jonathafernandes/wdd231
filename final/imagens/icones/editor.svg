@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Ícone de editor de código</title>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <path d="m25 21-11 11 11 11m14-22 11 11-11 11M36 16 28 48" fill="none" stroke="#3fb950" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

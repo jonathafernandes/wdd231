@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Caixa Dev reúne ferramentas úteis para estudar, desenvolver, testar e publicar projetos web.">
+  <meta name="author" content="Jonatha Fernandes">
+  <meta name="theme-color" content="#0d1117">
+  <meta property="og:title" content="Caixa Dev | Ferramentas para desenvolvimento web">
+  <meta property="og:description" content="Encontre ferramentas para cada etapa do seu projeto web.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jonathafernandes.github.io/wdd231/final/">
+  <meta property="og:image" content="https://jonathafernandes.github.io/wdd231/final/imagens/og-caixa-dev.webp">
+  <title>Caixa Dev | Ferramentas para desenvolvimento web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../estilos/normalize.css">
+  <link rel="stylesheet" href="estilos/index.css">
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/inicio.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="index.html" aria-label="Caixa Dev — página inicial">
+        <img src="imagens/logo-caixa-dev.svg" alt="" width="48" height="48">
+        <span>Caixa Dev</span>
+      </a>
+      <button class="menu-button" id="menu" type="button" aria-label="Abrir menu" aria-controls="navegacao-principal"
+        aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="navegacao-principal" aria-label="Navegação principal">
+        <a class="current-link" href="index.html" aria-current="page">Início</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="favoritos.html">Favoritos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="home-hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <h1>Encontre a ferramenta certa para cada etapa</h1>
+          <p class="hero-text">Uma seleção prática de recursos para escrever código, colaborar, testar interfaces e
+            publicar seus projetos.</p>
+        </div>
+        <div class="terminal" role="img" aria-label="Exemplo visual de um terminal listando ferramentas de deploy">
+          <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="terminal-content">
+            <p><span class="terminal-prompt">$</span> caixa-dev listar deploy</p>
+            <p class="terminal-muted">Listando ferramentas...</p>
+            <p><span class="terminal-success">✓</span> Vercel</p>
+            <p><span class="terminal-success">✓</span> Netlify</p>
+            <p><span class="terminal-success">✓</span> GitHub Pages</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="categorias-titulo">
+      <div class="section-heading">
+        <div>
+          <h2 id="categorias-titulo">Categorias</h2>
+        </div>
+        <a class="text-link" href="catalogo.html">Ver catálogo completo</a>
+      </div>
+      <div class="category-list" id="categorias">
+        <span>Editores</span>
+        <span>Versionamento</span>
+        <span>Build e runtime</span>
+        <span>Testes e API</span>
+        <span>Design</span>
+        <span>Deploy</span>
+        <span>Produtividade</span>
+      </div>
+    </section>
+
+    <section class="section section-muted" aria-labelledby="destaques-titulo">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 id="destaques-titulo">Ferramentas em destaque</h2>
+          </div>
+        </div>
+        <p class="status-message" id="status-destaques" role="status" aria-live="polite">
+          Os destaques serão carregados aqui.
+        </p>
+        <div class="tool-grid" id="ferramentas-destaque"></div>
+        <noscript>
+          <p class="notice">Ative o JavaScript para visualizar as ferramentas em destaque.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section container suggestion-layout" aria-labelledby="sugestao-titulo">
+      <div class="suggestion-copy">
+        <h2 id="sugestao-titulo">Conhece uma ferramenta útil?</h2>
+        <p>Envie sua sugestão. Os dados serão apresentados na página de confirmação antes de uma futura análise.</p>
+      </div>
+      <form class="form-panel" id="form-sugestao" action="confirmacao.html" method="get">
+        <div class="form-grid">
+          <label>Seu nome
+            <input type="text" name="nome" autocomplete="name" required>
+          </label>
+          <label>Seu e-mail
+            <input type="email" name="email" autocomplete="email" placeholder="nome@exemplo.com" required>
+          </label>
+          <label>Nome da ferramenta
+            <input type="text" name="ferramenta" required>
+          </label>
+          <label>Site oficial
+            <input type="url" name="url" placeholder="https://exemplo.com" required>
+          </label>
+          <label class="full-width">Categoria
+            <select name="categoria" required>
+              <option value="" selected disabled>Selecione uma categoria</option>
+              <option>Editores</option>
+              <option>Versionamento</option>
+              <option>Build e runtime</option>
+              <option>Testes e API</option>
+              <option>Design</option>
+              <option>Deploy</option>
+              <option>Produtividade</option>
+            </select>
+          </label>
+          <label class="full-width">Por que você recomenda essa ferramenta?
+            <textarea name="motivo" rows="5" required></textarea>
+          </label>
+        </div>
+        <input id="timestamp" name="timestamp" type="hidden">
+        <button class="button button-primary" type="submit">Enviar sugestão</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div><a class="brand footer-brand" href="index.html"><img src="imagens/logo-caixa-dev.svg" alt="" width="40"
+            height="40"><span>Caixa Dev</span></a>
+        <p>Recursos práticos para quem constrói a web.</p>
+      </div>
+      <nav aria-label="Links do rodapé"><a href="catalogo.html">Catálogo</a><a href="favoritos.html">Favoritos</a><a
+          href="atribuicoes.html">Atribuições</a></nav>
+      <div class="footer-meta">
+        <p>Vídeo de demonstração: <span>link pendente</span></p>
+        <p>&copy; <time data-current-year datetime="2026">2026</time> Jonatha Fernandes</p>
+        <p>Última modificação: <time data-last-modified datetime="2026-12-10">10/12/2026</time></p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

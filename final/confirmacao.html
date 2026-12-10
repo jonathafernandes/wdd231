@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Confirmação da sugestão enviada para a Caixa Dev.">
+  <meta name="author" content="Jonatha Fernandes">
+  <meta name="theme-color" content="#0d1117">
+  <title>Sugestão recebida | Caixa Dev</title>
+  <link rel="icon" href="imagens/logo-caixa-dev.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../estilos/normalize.css">
+  <link rel="stylesheet" href="estilos/index.css">
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/confirmacao.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner container"><a class="brand" href="index.html" aria-label="Caixa Dev — página inicial"><img
+          src="imagens/logo-caixa-dev.svg" alt="" width="48" height="48"><span>Caixa Dev</span></a><button
+        class="menu-button" id="menu" type="button" aria-label="Abrir menu" aria-controls="navegacao-principal"
+        aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="navegacao-principal" aria-label="Navegação principal"><a href="index.html">Início</a><a
+          href="catalogo.html">Catálogo</a><a href="favoritos.html">Favoritos</a></nav>
+    </div>
+  </header>
+  <main id="conteudo" class="container page-main confirmation-page">
+    <header class="page-intro">
+      <h1>Sugestão recebida</h1>
+      <p>Obrigado por compartilhar uma ferramenta com a comunidade. Confira abaixo os dados enviados.</p>
+    </header>
+    <section class="confirmation-panel" aria-labelledby="dados-titulo">
+      <div class="confirmation-mark" aria-hidden="true">✓</div>
+      <h2 id="dados-titulo">Resumo da sugestão</h2>
+      <dl id="confirmacao-dados">
+        <div>
+          <dt>Nome</dt>
+          <dd id="confirmacao-nome">—</dd>
+        </div>
+        <div>
+          <dt>E-mail</dt>
+          <dd id="confirmacao-email">—</dd>
+        </div>
+        <div>
+          <dt>Ferramenta</dt>
+          <dd id="confirmacao-ferramenta">—</dd>
+        </div>
+        <div>
+          <dt>Site oficial</dt>
+          <dd id="confirmacao-url">—</dd>
+        </div>
+        <div>
+          <dt>Categoria</dt>
+          <dd id="confirmacao-categoria">—</dd>
+        </div>
+        <div class="full-width">
+          <dt>Motivo</dt>
+          <dd id="confirmacao-motivo">—</dd>
+        </div>
+        <div class="full-width">
+          <dt>Enviado em</dt>
+          <dd id="confirmacao-timestamp">—</dd>
+        </div>
+      </dl>
+      <div class="button-group"><a class="button button-primary" href="catalogo.html">Explorar catálogo</a><a
+          class="button button-secondary" href="index.html">Voltar ao início</a></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div><a class="brand footer-brand" href="index.html"><img src="imagens/logo-caixa-dev.svg" alt="" width="40"
+            height="40"><span>Caixa Dev</span></a>
+        <p>Recursos práticos para quem constrói a web.</p>
+      </div>
+      <nav aria-label="Links do rodapé"><a href="catalogo.html">Catálogo</a><a href="favoritos.html">Favoritos</a><a
+          href="atribuicoes.html">Atribuições</a></nav>
+      <div class="footer-meta">
+        <p>Vídeo de demonstração: <span>link pendente</span></p>
+        <p>&copy; <time data-current-year datetime="2026">2026</time> Jonatha Fernandes</p>
+        <p>Última modificação: <time data-last-modified datetime="2026-12-10">10/12/2026</time></p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

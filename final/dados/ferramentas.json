@@ -1,0 +1,182 @@
+[
+  {
+    "id": "visual-studio-code",
+    "nome": "Visual Studio Code",
+    "categoria": "Editores",
+    "descricao": "Editor de código extensível com terminal integrado, depuração e suporte a diversas linguagens.",
+    "acesso": "Grátis",
+    "url": "https://code.visualstudio.com/",
+    "icone": "imagens/icones/editor.svg",
+    "destaque": true
+  },
+  {
+    "id": "codepen",
+    "nome": "CodePen",
+    "categoria": "Editores",
+    "descricao": "Ambiente online para criar, testar e compartilhar experiências com HTML, CSS e JavaScript.",
+    "acesso": "Freemium",
+    "url": "https://codepen.io/",
+    "icone": "imagens/icones/editor.svg",
+    "destaque": false
+  },
+  {
+    "id": "git",
+    "nome": "Git",
+    "categoria": "Versionamento",
+    "descricao": "Sistema distribuído de controle de versão para acompanhar mudanças e colaborar em projetos.",
+    "acesso": "Grátis",
+    "url": "https://git-scm.com/",
+    "icone": "imagens/icones/versionamento.svg",
+    "destaque": false
+  },
+  {
+    "id": "github",
+    "nome": "GitHub",
+    "categoria": "Versionamento",
+    "descricao": "Plataforma para hospedar repositórios, revisar código e automatizar fluxos de desenvolvimento.",
+    "acesso": "Freemium",
+    "url": "https://github.com/",
+    "icone": "imagens/icones/versionamento.svg",
+    "destaque": true
+  },
+  {
+    "id": "nodejs",
+    "nome": "Node.js",
+    "categoria": "Build e runtime",
+    "descricao": "Ambiente de execução JavaScript multiplataforma voltado a aplicações, ferramentas e servidores.",
+    "acesso": "Grátis",
+    "url": "https://nodejs.org/",
+    "icone": "imagens/icones/runtime.svg",
+    "destaque": false
+  },
+  {
+    "id": "npm",
+    "nome": "npm",
+    "categoria": "Build e runtime",
+    "descricao": "Gerenciador de pacotes e registro de módulos reutilizáveis para projetos JavaScript.",
+    "acesso": "Grátis",
+    "url": "https://www.npmjs.com/",
+    "icone": "imagens/icones/runtime.svg",
+    "destaque": false
+  },
+  {
+    "id": "vite",
+    "nome": "Vite",
+    "categoria": "Build e runtime",
+    "descricao": "Ferramenta de desenvolvimento frontend com servidor rápido e processo de build otimizado.",
+    "acesso": "Grátis",
+    "url": "https://vite.dev/",
+    "icone": "imagens/icones/runtime.svg",
+    "destaque": true
+  },
+  {
+    "id": "chrome-devtools",
+    "nome": "Chrome DevTools",
+    "categoria": "Testes e API",
+    "descricao": "Conjunto de ferramentas do navegador para inspecionar, depurar e medir páginas web.",
+    "acesso": "Grátis",
+    "url": "https://developer.chrome.com/docs/devtools/",
+    "icone": "imagens/icones/testes-api.svg",
+    "destaque": false
+  },
+  {
+    "id": "lighthouse",
+    "nome": "Lighthouse",
+    "categoria": "Testes e API",
+    "descricao": "Auditoria automatizada de desempenho, acessibilidade, práticas recomendadas e SEO.",
+    "acesso": "Grátis",
+    "url": "https://developer.chrome.com/docs/lighthouse/",
+    "icone": "imagens/icones/testes-api.svg",
+    "destaque": true
+  },
+  {
+    "id": "postman",
+    "nome": "Postman",
+    "categoria": "Testes e API",
+    "descricao": "Plataforma para construir, documentar, executar e testar requisições e coleções de APIs.",
+    "acesso": "Freemium",
+    "url": "https://www.postman.com/",
+    "icone": "imagens/icones/testes-api.svg",
+    "destaque": false
+  },
+  {
+    "id": "responsively-app",
+    "nome": "Responsively App",
+    "categoria": "Testes e API",
+    "descricao": "Navegador para testar interfaces responsivas simultaneamente em diferentes viewports.",
+    "acesso": "Grátis",
+    "url": "https://responsively.app/",
+    "icone": "imagens/icones/testes-api.svg",
+    "destaque": false
+  },
+  {
+    "id": "figma",
+    "nome": "Figma",
+    "categoria": "Design",
+    "descricao": "Ambiente colaborativo para projetar interfaces, criar protótipos e compartilhar especificações.",
+    "acesso": "Freemium",
+    "url": "https://www.figma.com/",
+    "icone": "imagens/icones/design.svg",
+    "destaque": true
+  },
+  {
+    "id": "penpot",
+    "nome": "Penpot",
+    "categoria": "Design",
+    "descricao": "Plataforma aberta de design e prototipação criada para colaboração entre design e código.",
+    "acesso": "Grátis",
+    "url": "https://penpot.app/",
+    "icone": "imagens/icones/design.svg",
+    "destaque": false
+  },
+  {
+    "id": "netlify",
+    "nome": "Netlify",
+    "categoria": "Deploy",
+    "descricao": "Plataforma de publicação web com integração Git, previews e recursos para aplicações modernas.",
+    "acesso": "Freemium",
+    "url": "https://www.netlify.com/",
+    "icone": "imagens/icones/deploy.svg",
+    "destaque": false
+  },
+  {
+    "id": "vercel",
+    "nome": "Vercel",
+    "categoria": "Deploy",
+    "descricao": "Plataforma de deploy com integração contínua, CDN e fluxos voltados a aplicações frontend.",
+    "acesso": "Freemium",
+    "url": "https://vercel.com/",
+    "icone": "imagens/icones/deploy.svg",
+    "destaque": true
+  },
+  {
+    "id": "github-pages",
+    "nome": "GitHub Pages",
+    "categoria": "Deploy",
+    "descricao": "Hospedagem de sites estáticos diretamente de um repositório hospedado no GitHub.",
+    "acesso": "Grátis",
+    "url": "https://pages.github.com/",
+    "icone": "imagens/icones/deploy.svg",
+    "destaque": false
+  },
+  {
+    "id": "trello",
+    "nome": "Trello",
+    "categoria": "Produtividade",
+    "descricao": "Quadros visuais para organizar tarefas, acompanhar etapas e coordenar projetos em equipe.",
+    "acesso": "Freemium",
+    "url": "https://trello.com/",
+    "icone": "imagens/icones/produtividade.svg",
+    "destaque": false
+  },
+  {
+    "id": "notion",
+    "nome": "Notion",
+    "categoria": "Produtividade",
+    "descricao": "Espaço de trabalho para documentação, planejamento, bases de conhecimento e organização pessoal.",
+    "acesso": "Freemium",
+    "url": "https://www.notion.com/",
+    "icone": "imagens/icones/produtividade.svg",
+    "destaque": false
+  }
+]

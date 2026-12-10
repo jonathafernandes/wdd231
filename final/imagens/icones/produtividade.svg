@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Ícone de produtividade</title>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <path d="M19 16h26v34H19z" fill="none" stroke="#3fb950" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m24 27 3 3 5-6m4 4h5m-17 12 3 3 5-6m4 4h5" fill="none" stroke="#3fb950" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

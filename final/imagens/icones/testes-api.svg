@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Ícone de testes e API</title>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <path d="M20 15h24v34H20z" fill="none" stroke="#3fb950" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m25 27 5 5 10-11m-15 20h14" fill="none" stroke="#3fb950" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
